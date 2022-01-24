@@ -25,7 +25,6 @@ Nebula-Dockerized is a container that holds three modules that can be used for d
 
 ### Anticipated Platforms and Tooling
 
-* Ubuntu 16.04 or Newer
 * Git
 * Docker
 * Node.js
@@ -37,21 +36,21 @@ Nebula-Dockerized is a container that holds three modules that can be used for d
 
 ## Relevant Ethical Principles
 
-1.01.Accept full responsibility for their own work
+1.01. Accept full responsibility for their own work
 
-3.07.Strive to fully understand the specifications for software on which they work.
+3.07. Strive to fully understand the specifications for software on which they work.
 
-3.11.Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+3.11. Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
 
-3.15.Treat all forms of software maintenance with the same professionalism as new development.
+3.15. Treat all forms of software maintenance with the same professionalism as new development.
 
-6.08.Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work. 
+6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work. 
 
-7.02.Assist colleagues in professional development.
+7.02. Assist colleagues in professional development.
 
-8.03.Improve their ability to produce accurate, informative, and well-written documentation.
+8.03. Improve their ability to produce accurate, informative, and well-written documentation.
 
-8.04.Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
 
 
