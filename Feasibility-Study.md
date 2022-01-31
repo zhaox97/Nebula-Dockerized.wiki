@@ -2,6 +2,9 @@
 
 ![](http://www.nasa.gov/sites/default/files/thumbnails/image/hubble_ngc2024_flame1_wfc3_ir_display.jpg)
 
+## Link to Slideshow:
+[Team Visualize Feasibility Slides](https://docs.google.com/presentation/d/1865UWQ7hRCS9OSO1WndZ-pw4C_--7V6pxmsi4sNmPSc/edit#slide=id.g10dd857a5d8_0_21)
+
 ## Overview
 Nebula is a node.js server that acts as a visualization controller for multiple different systems.  The two main systems are Andromeda and Cosmos, which are both visual analytics systems.  Andromeda supports exploratory analyses of high-dimensional data, while Cosmos supports exploration of large text datasets. The main goal for this capstone project is to update the backend of Nebula.  Python 2.7 is currently used for Nebula, and as a result many modules are now deprecated.  This will lead to issues with many other portions of the code, including Python modules, node.js server, and the Docker code.  These will all likely need updating in order to work with newer modules.
 
