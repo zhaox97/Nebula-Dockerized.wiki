@@ -40,6 +40,9 @@ This branch reflects states with the latest delivered development changes for th
 Our feature branch is a little different from a normal project. Instead of creating new features. We will be using this branch to update each feature we’ve already had.
 ##### Report Branch
 Report branch will do the documentation stuff and report any bugs or failures we have. For those bugs or failures, we will need to report our potential solutions as well.
+
+![](https://keep.google.com/u/0/media/v2/1JmE-5-sIgZCXAP8UDnNexXU_VAp4VkqEX5jFuHPcKNLcQwmuSBMI-ZHsqDhMEms/1xPCf0Sk3njGSFkBkz8Bkw3MLuG8yxp2BmEX2MBJkmZzlgxeOtS3zPXa_EzOfxrCj?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp)
+
 ### Repository and Submodules
 #### Nebula-Dockerized
 This repository contains three other repositories.  Each of these contain the different systems that make up Nebula.This repository serves as a potentially simpler way of installing and launching all our web applications. This build of the project opts for using Docker as a means of virtualization. 
@@ -64,6 +67,10 @@ Our project will be developed within the Ubuntu 20.04 virtual environment. Each 
 ## Non-trivial Requirements
 ### Nebula Pipeline Structure
 Each of the three main components, Models, Data Controllers, and Connectors, have a base class defined within the pipeline module. New instances of these components simply need to overwrite the methods defined in these classes as they are described in the comments. 
+
+![](https://keep.google.com/u/0/media/v2/14Q_Pn8w0QcYt_v3q5bZk1hKSIVIPlz5PRbaMJQ7TU7GIOSV2j6IT66KAsivLrIJE/14kq61JmpJYo6sD3kDpzekBXAE-THXWx38liPp8ZPxAGbFC5nscPFRmijqUzZstSG?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp)
+
+
 ### Data Controllers
 The Data Controller mediates access to whatever underlying data is being visualized. While essentially operating as a Model itself, it has one extra key function: its get method. Visualizations can use this get method to directly access the underlying data or metadata without having to run an iteration of the pipeline.
 ### Models
