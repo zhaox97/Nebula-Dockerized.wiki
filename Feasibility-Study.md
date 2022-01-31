@@ -68,7 +68,7 @@ Our project will be developed within the Ubuntu 20.04 virtual environment. Each 
 ### Nebula Pipeline Structure
 Each of the three main components, Models, Data Controllers, and Connectors, have a base class defined within the pipeline module. New instances of these components simply need to overwrite the methods defined in these classes as they are described in the comments. 
 
-![](https://keep.google.com/u/0/media/v2/14Q_Pn8w0QcYt_v3q5bZk1hKSIVIPlz5PRbaMJQ7TU7GIOSV2j6IT66KAsivLrIJE/14kq61JmpJYo6sD3kDpzekBXAE-THXWx38liPp8ZPxAGbFC5nscPFRmijqUzZstSG?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp)
+![](https://github.com/lamairki/projectImages/blob/master/Pipeline_Structure.png?raw=true)
 
 
 ### Data Controllers
