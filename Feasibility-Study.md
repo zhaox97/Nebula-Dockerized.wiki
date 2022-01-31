@@ -41,7 +41,7 @@ Our feature branch is a little different from a normal project. Instead of creat
 ##### Report Branch
 Report branch will do the documentation stuff and report any bugs or failures we have. For those bugs or failures, we will need to report our potential solutions as well.
 
-
+![](https://github.com/lamairki/projectImages/blob/master/Branch_Structure.png?raw=true)
 
 ### Repository and Submodules
 #### Nebula-Dockerized
