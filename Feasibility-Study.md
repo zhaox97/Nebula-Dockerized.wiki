@@ -41,7 +41,7 @@ Our feature branch is a little different from a normal project. Instead of creat
 ##### Report Branch
 Report branch will do the documentation stuff and report any bugs or failures we have. For those bugs or failures, we will need to report our potential solutions as well.
 
-[[images/Branch_Structure]]
+[[images/Branch_Structure.png]]
 
 ### Repository and Submodules
 #### Nebula-Dockerized
