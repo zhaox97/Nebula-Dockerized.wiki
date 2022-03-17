@@ -36,7 +36,7 @@ Kirk
 Kirk
 
 ## Update Of burndown Chart
-![sprint 3 burndown](https://user-images.githubusercontent.com/70980944/153670547-0f9fc89a-a143-4471-815b-63a8c8cf8d0d.PNG)
+
 
 ## Teamwork Reflections
 
@@ -44,3 +44,5 @@ Kirk
 
 
 ## Conclusion
+
+Overall the team is not far off from making Andromeda a fully working tool.  Despite facing some setbacks, the team will likely be able to Once the team is able to fix the communication issues originating from the Nebula server, we can move on to fixing any problems that may arise in the python backend.  Depending on how well this goes the team may be able to expand to other tools in Nebula, but for now the main focus is to make sure Andromeda is working correctly, along with updating the documentation once it is complete.
