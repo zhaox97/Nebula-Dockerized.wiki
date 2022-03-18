@@ -16,7 +16,7 @@ Hunter believes that this sprint did not go as expected, as the team ran into un
 
 Kirk 
 
-Aaron 
+Aaron also encountered the same issue. The team ran into some unexpected error while updating the javascript files. The team needs to put in some effort to fix the error. 
 
 ## Problems Encountered
 
