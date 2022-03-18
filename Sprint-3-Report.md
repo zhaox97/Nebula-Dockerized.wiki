@@ -8,7 +8,7 @@ Hunter’s goal for this sprint was to work on the JavaScript code in order to g
 
 Kirk’s goal for this sprint was to
 
-Aaron’s goal for the sprint was to 
+Aaron’s goal for the sprint was to work on the app.js and nebula.js in order to fix the failure of loading data. He planned to debug those files and learn about socket.io and try to find a solution.
 
 ## Progress Reflection
 
@@ -33,7 +33,7 @@ Hunter Plans on giving ZeroMQ a few more attempts but is expecting the switch to
 
 Kirk
 
-Kirk
+Aaron
 
 ## Update Of burndown Chart
 
