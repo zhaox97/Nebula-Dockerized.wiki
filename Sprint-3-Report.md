@@ -16,7 +16,7 @@ Hunter believes that this sprint did not go as expected, as the team ran into un
 
 Kirk 
 
-Aaron also encountered the same issue. The team ran into some unexpected error while updating the javascript files. The team needs to put in some effort to fix the error. 
+Aaron also encountered the same issue. The team ran into some unexpected error while loading data. The team needs to put in some effort to fix the error. We are pretty close since it should be the syntax issue. As long as we find the right syntax of ZeroMQ, we will figure it out. 
 
 ## Problems Encountered
 
@@ -24,7 +24,7 @@ While Hunter and the team were able to get Andromeda partially working, the comm
 
 Kirk
 
-Aaron 
+The problem Aaron have is the connection failure between Nebula server and python backend. Our team is working hard to find a solution to fix the error. 
 
 ## Projected Progress
 
@@ -33,7 +33,8 @@ Hunter Plans on giving ZeroMQ a few more attempts but is expecting the switch to
 
 Kirk
 
-Aaron
+Our team is working hard to find the right syntax of using ZeroMQ. Aaron believes as long as we find the it, we could make a huge progress.
+We plan to figure it out by the next sprint and try to update the python backend and some of the clients as well.
 
 ## Update Of burndown Chart
 
