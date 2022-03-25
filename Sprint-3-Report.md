@@ -40,7 +40,7 @@ We plan to figure it out by the next sprint and try to update the python backend
 ![sprint 3 burndown](https://github.com/chopph/Images/blob/main/burndown%20chart%20march%2013.PNG)
 
 ## Teamwork Reflections
-
+The team has continued to work together to solve the main bugs required to complete Andromeda.  While we have faced some setbacks and had to make some decisions, we have been able to put in good effort in order to complete a working product by the deadline.
 
 
 
