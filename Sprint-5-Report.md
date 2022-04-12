@@ -12,7 +12,7 @@ Aaron’s goal for the sprint was to
 
 ## Progress Reflection
 
-Hunter Managed to create a new Socket.IO connector that functioned similarly to the ZeroMQ connector.  As this was not working well, he also created a simple print connector, to help diagnose some of the issues that we were facing.  
+Hunter managed to create a new Socket.IO connector that functioned similarly to the ZeroMQ connector.  As this was not working well, he also created a simple print connector, to help diagnose some of the issues that we were facing.  
 
 Kirk
 
