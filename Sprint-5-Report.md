@@ -38,7 +38,9 @@ Aaron
 
 
 ## Update Of burndown Chart
+![Sprint 5 burndown](https://github.com/chopph/Images/blob/main/Burndown%20Sprint%205.PNG)
 
+The team decided to not close any issues for this sprint.  While we have made some progress, we still need to get the same portion of the project working.  These will be the last issues of our project.
 
 ## Teamwork Reflections
 
