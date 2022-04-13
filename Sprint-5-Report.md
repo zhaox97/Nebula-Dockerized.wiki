@@ -8,7 +8,7 @@ Hunter’s goal for this sprint was to fix the communication errors between the 
 
 Kirk’s goal for this sprint was to get the communication between Python and JS working.  
 
-Aaron’s goal for the sprint was to
+Aaron’s goal for the sprint was to fix the communication error between Python and JS server. 
 
 ## Progress Reflection
 
@@ -16,7 +16,7 @@ Hunter managed to create a new Socket.IO connector that functioned similarly to 
 
 Kirk used the connectors that Hunter created to attempt to fix the communication issues.  
 
-Aaron 
+Aaron learned how to use socket.io to send an object from server to client and send the object from a client to server as well.He tried to use io-stream to fix the connection issue.
 
 ## Problems Encountered
 
@@ -24,7 +24,7 @@ Hunter found that while it seems that the server is now actually attempting to c
 
 Kirk found that after struggling with finding the errors that were popping up, it was discovered very late in the sprint that one of the main issues that we were actually running into was that the CSV files were formatted in a way that the line reader we were using was failing to properly parse them.  This inability to read the data is where our true problems lied.  Once we fixed the CSV files we were able to read them in correctly and began getting more connector errors concerning Python's inability to find our custom modules.  This problem should be an easy fix.
 
-Aaron 
+While Aaron tried to use io-stream. The data that transferred to client was incorrect. The socket.on function error exists. 
 
 ## Projected Progress
 
@@ -33,7 +33,7 @@ Hunter plans on fixing these modules errors so that the connector, and Andromeda
 
 Kirk plans to fix the errors we are getting in association with the modules not being able to be found and hopes to get the communication up and running early in the sprint.
 
-Aaron
+Aaron plans to fix the errors using pipe and io-stream. 
 
 
 
