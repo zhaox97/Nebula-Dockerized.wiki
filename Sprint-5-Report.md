@@ -43,8 +43,7 @@ Aaron
 The team decided to not close any issues for this sprint.  While we have made some progress, we still need to get the same portion of the project working.  These will be the last issues of our project.
 
 ## Teamwork Reflections
-
-
+The team is doing well in making progress on the project, along with creating a descriptive poster for our project.  One thing the team has struggled with is finding enough times for collaborative work.
 
 
 ## Conclusion
