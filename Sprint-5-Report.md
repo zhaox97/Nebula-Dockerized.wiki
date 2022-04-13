@@ -6,7 +6,7 @@ Team Visualize’s goal for this sprint was
 
 Hunter’s goal for this sprint was to fix the communication errors between the python backend and the Nebula server.  After implementing Socket.io into the nebula server, Hunter worked to create a new Socket.io connector so that the backend and server are able to communicate.
 
-Kirk’s goal for this sprint was to 
+Kirk’s goal for this sprint was to get the communication between Python and JS working.  
 
 Aaron’s goal for the sprint was to
 
@@ -14,7 +14,7 @@ Aaron’s goal for the sprint was to
 
 Hunter managed to create a new Socket.IO connector that functioned similarly to the ZeroMQ connector.  As this was not working well, he also created a simple print connector, to help diagnose some of the issues that we were facing.  
 
-Kirk
+Kirk used the connectors that Hunter created to attempt to fix the communication issues.  
 
 Aaron 
 
@@ -22,7 +22,7 @@ Aaron
 
 Hunter found that while it seems that the server is now actually attempting to communicate through the connector, some new errors occurred.  These errors mostly have to do with finding some of the modules needed for the communication to occur.
 
-Kirk 
+Kirk found that after struggling with finding the errors that were popping up, it was discovered very late in the sprint that one of the main issues that we were actually running into was that the CSV files were formatted in a way that the line reader we were using was failing to properly parse them.  This inability to read the data is where our true problems lied.  Once we fixed the CSV files we were able to read them in correctly and began getting more connector errors concerning Python's inability to find our custom modules.  This problem should be an easy fix.
 
 Aaron 
 
@@ -31,7 +31,7 @@ Aaron
 
 Hunter plans on fixing these modules errors so that the connector, and Andromeda model start working correctly 
 
-Kirk 
+Kirk plans to fix the errors we are getting in association with the modules not being able to be found and hopes to get the communication up and running early in the sprint.
 
 Aaron
 
