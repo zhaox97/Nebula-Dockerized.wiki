@@ -8,7 +8,6 @@ The main module we focused on was Nebula, which acts as the visualization contro
 
 # Nebula
 
-(will insert picture here)
 
 ### nebula.js
 The nebula Node.js module contains the heart of the logic pertaining to the displaying of the data and the pipeline. The ports to run the pipeline on are hard coded within this module. It also handles the core WebSocket logic by listening for incoming WebSocket connections on the web server, handling tracking rooms and clients, and synching messages between them. It is loaded as a module from app.js.
@@ -18,7 +17,7 @@ This part of the project was originally created with Nodeclipse.  Nodeclipse is 
 
 ### Pipeline Components
 Each of the three main components, Models, Data Controllers, and Connectors, have a base class defined within the pipeline module. New instances of these components simply need to overwrite the methods defined in these classes as they are described in the comments. The structure of a pipeline can be seen in the following figure:
-(will insert picture here)
+
 
 ## Technical Detail
 
